@@ -1,4 +1,4 @@
---// MM2 Hitbox Murder GUI (Hidden Hitbox)
+--// MM2 Hitbox 25 (Best)
 --// By DINH_KHOI28215
 
 local Players = game:GetService("Players")
@@ -52,8 +52,8 @@ end
 local function setHitbox(char)
     local hrp = char:FindFirstChild("HumanoidRootPart")
     if hrp then
-        hrp.Size = Vector3.new(1000,1000,1000)
-        hrp.Transparency = 1 -- ẨN HOÀN TOÀN
+        hrp.Size = Vector3.new(25,25,25)
+        hrp.Transparency = 1 -- ẨN
         hrp.CanCollide = false
         hrp.Massless = true
     end
@@ -88,7 +88,7 @@ Toggle.MouseButton1Click:Connect(function()
     Toggle.Text = enabled and "Disable" or "Enable"
 
     if enabled then
-        notify("Đã bật hitbox 1000 😈")
+        notify("Đã bật hitbox 25 😈")
     else
         notify("Đã tắt hitbox")
         for _,v in pairs(Players:GetPlayers()) do
